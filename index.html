@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oliver Stivine Murwa | Software Developer Portfolio</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: '#3b82f6', // Modern Tech Blue
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans scroll-smooth relative min-h-screen">
+
+    <!-- Fixed Image Background Layer with High-Tech Dark Overlay -->
+    <div class="fixed inset-0 z-0 overflow-hidden pointer-events-none">
+        <img 
+            src="pexels-obi-onyeador-1787470-13123650.jpg" 
+            alt="Tech Background" 
+            class="w-full h-full object-cover scale-105 filter blur-[2px]"
+        >
+        <!-- Dark overlay with blue-tinted radial gradient to keep contrast sharp -->
+        <div class="absolute inset-0 bg-gradient-to-b from-gray-950/90 via-gray-950/85 to-gray-950/95 mix-blend-multiply"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.08),transparent_70%)]"></div>
+    </div>
+
+    <!-- Main Content Wrapper -->
+    <div class="relative z-10">
+        <!-- Header / Navigation -->
+        <header class="fixed top-0 left-0 w-full bg-gray-950/70 backdrop-blur-md z-50 border-b border-gray-800/40">
+            <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+                <a href="#" class="text-xl font-bold tracking-wider text-brand">&lt;OLIVER.M/&gt;</a>
+                <div class="space-x-6 text-sm font-medium text-gray-400">
+                    <a href="#about" class="hover:text-white transition">About</a>
+                    <a href="#skills" class="hover:text-white transition">Skills</a>
+                    <a href="#projects" class="hover:text-white transition">Projects</a>
+                    <a href="#contact" class="hover:text-white transition">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Hero / About Section -->
+        <section id="about" class="min-h-screen flex flex-col justify-center items-center text-center px-6 pt-28 pb-12">
+            <div class="inline-block bg-blue-500/10 text-brand text-xs font-semibold tracking-widest px-4 py-1.5 rounded-full border border-blue-500/20 mb-8">
+                AVAILABLE FOR OPPORTUNITIES
+            </div>
+            
+            <!-- Profile Picture Integration -->
+            <div class="relative mb-8">
+                <div class="absolute inset-0 bg-brand/30 rounded-full blur-2xl"></div>
+                <img src="profile.jpg" alt="Oliver Stivine Murwa" class="relative w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-gray-800 shadow-2xl mx-auto">
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4 tracking-tight text-white">
+                Hi, I'm <span class="text-brand">Oliver Stivine Murwa</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 max-w-3xl mb-8 leading-relaxed">
+                A forward-thinking Software Developer dedicated to engineering clean, efficient, and exceptionally user-friendly digital experiences. Specializing in modern web technologies, full-stack architecture, and enterprise cloud solutions.
+            </p>
+            <div class="flex gap-4">
+                <a href="#projects" class="bg-brand hover:bg-blue-600 text-white font-medium px-6 py-3 rounded-lg shadow-lg shadow-blue-500/20 transition duration-300">
+                    Explore My Projects
+                </a>
+                <a href="#contact" class="bg-gray-800 hover:bg-gray-700 text-gray-300 font-medium px-6 py-3 rounded-lg border border-gray-700 transition duration-300">
+                    Get In Touch
+                </a>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="max-w-6xl mx-auto px-6 py-24 border-t border-gray-800/60">
+            <div class="text-center md:text-left mb-12">
+                <h2 class="text-3xl font-bold text-white">Technical Skills</h2>
+                <p class="text-gray-400 mt-2">The tools, languages, and frameworks I leverage to bring robust enterprise applications to life.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Frontend Stack -->
+                <div class="bg-gray-900/40 backdrop-blur-md border border-gray-800/60 rounded-xl p-6 shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-brand"></span> Frontend
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">JavaScript (ES6+)</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">TypeScript</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">React.js</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Next.js</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Tailwind CSS</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">HTML5 / CSS3</span>
+                    </div>
+                </div>
+
+                <!-- Backend & Database -->
+                <div class="bg-gray-900/40 backdrop-blur-md border border-gray-800/60 rounded-xl p-6 shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-green-500"></span> Backend & FinTech
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Node.js / Express</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Python / Django</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">M-Pesa API (STK Push)</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">RESTful / GraphQL APIs</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">MongoDB & PostgreSQL</span>
+                    </div>
+                </div>
+
+                <!-- Cloud & Virtualization -->
+                <div class="bg-gray-900/40 backdrop-blur-md border border-gray-800/60 rounded-xl p-6 shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-amber-500"></span> Cloud & Systems
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Cloud Computing</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Docker Containers</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Virtualization (Hypervisors)</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">NIST Cloud Standards</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Linux / Bash Scripting</span>
+                    </div>
+                </div>
+
+                <!-- Networking & Tools -->
+                <div class="bg-gray-900/40 backdrop-blur-md border border-gray-800/60 rounded-xl p-6 shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-purple-500"></span> Networks & Workflow
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Cisco Infrastructure</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Subnetting & Routing</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Git & GitHub CI/CD</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Postman API Testing</span>
+                        <span class="bg-gray-950/60 px-3 py-1.5 rounded-md text-xs font-medium text-gray-300 border border-gray-800/80">Agile / Scrum</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="max-w-6xl mx-auto px-6 py-24 border-t border-gray-800/60">
+            <div class="text-center md:text-left mb-12">
+                <h2 class="text-3xl font-bold text-white">Featured Projects</h2>
+                <p class="text-gray-400 mt-2">A small collection of recent systems I've built from scratch.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="bg-gray-900/30 backdrop-blur-md border border-gray-800/60 rounded-xl p-6 hover:border-gray-700 transition flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="text-xs font-bold text-brand uppercase tracking-widest mb-2">Logistics & Fleet</div>
+                        <h3 class="text-xl font-bold mb-3 text-white">Sentinel Omni Dashboard</h3>
+                        <p class="text-gray-400 mb-6 text-sm leading-relaxed">
+                            An advanced single-page admin portal built to handle real-time transit telemetry, fleet dispatching operations, and integrated cargo lifecycle milestones.
+                        </p>
+                    </div>
+                    <div class="flex space-x-4 text-sm font-medium pt-4 border-t border-gray-800/60">
+                        <a href="#" class="text-white hover:underline">Live Demo →</a>
+                        <a href="#" class="text-gray-500 hover:text-gray-300 transition">GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-gray-900/30 backdrop-blur-md border border-gray-800/60 rounded-xl p-6 hover:border-gray-700 transition flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="text-xs font-bold text-emerald-400 uppercase tracking-widest mb-2">FinTech & Automation</div>
+                        <h3 class="text-xl font-bold mb-3 text-white">Nexus Gateway Engine</h3>
+                        <p class="text-gray-400 mb-6 text-sm leading-relaxed">
+                            A robust payment microservice handling automatic consumer checkouts via secure M-Pesa STK Push triggers, callback validation, and instant ledger matching.
+                        </p>
+                    </div>
+                    <div class="flex space-x-4 text-sm font-medium pt-4 border-t border-gray-800/60">
+                        <a href="#" class="text-white hover:underline">Live Demo →</a>
+                        <a href="#" class="text-gray-500 hover:text-gray-300 transition">GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-gray-900/30 backdrop-blur-md border border-gray-800/60 rounded-xl p-6 hover:border-gray-700 transition flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="text-xs font-bold text-purple-400 uppercase tracking-widest mb-2">SaaS / Academics</div>
+                        <h3 class="text-xl font-bold mb-3 text-white">StudyBud Forum</h3>
+                        <p class="text-gray-400 mb-6 text-sm leading-relaxed">
+                            A peer-to-peer campus web framework supporting dynamic community boards, distributed note caches, and synchronized instant chat channels.
+                        </p>
+                    </div>
+                    <div class="flex space-x-4 text-sm font-medium pt-4 border-t border-gray-800/60">
+                        <a href="#" class="text-white hover:underline">Live Demo →</a>
+                        <a href="#" class="text-gray-500 hover:text-gray-300 transition">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="max-w-3xl mx-auto px-6 py-24 text-center border-t border-gray-800/60">
+            <h2 class="text-3xl font-bold text-white mb-4">Let's Connect</h2>
+            <p class="text-gray-400 mb-8 max-w-lg mx-auto">
+                Whether you have an upcoming system architecture design, looking to optimize cloud infrastructure, or need localized payment engine integrations—drop a line.
+            </p>
+            <a href="mailto:oliverstivine@gmail.com" class="inline-block bg-gray-900/60 hover:bg-gray-800 text-white font-medium px-8 py-3.5 rounded-lg border border-gray-700 transition duration-300 shadow-xl">
+                oliverstivine@gmail.com
+            </a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-8 text-center text-xs text-gray-600 border-t border-gray-800/40">
+            <p>&copy; 2026 Oliver Stivine Murwa. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
